@@ -1,0 +1,18 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivos do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Banco de dados local
+plates.db
+
+# Saídas geradas
+static/outputs/*
+!static/outputs/.gitkeep
+
+# Logs
+*.log

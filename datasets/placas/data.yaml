@@ -1,0 +1,7 @@
+path: ./datasets/placas
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: license_plate

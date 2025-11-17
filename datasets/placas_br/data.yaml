@@ -1,0 +1,7 @@
+# datasets/placas_br/data.yaml
+path: ./datasets/placas_br
+train: train/images
+val: valid/images
+
+names:
+  0: license_plate
